@@ -1,0 +1,12 @@
+{
+  "name": "valore-team",
+  "displayName": "Valore — Equipe de 7 Especialistas",
+  "version": "1.0.0",
+  "description": "Orquestra 7 agentes especialistas (Arquiteto, UX/UI, Front-end, Back-end, Code Review, QA/Debug e DevOps) dedicados ao desenvolvimento, qualidade e release do aplicativo Valore Gestão Financeira.",
+  "author": "Allan",
+  "suggestedPrompts": [
+    "Acione o @qa-debug para auditar a qualidade completa do Valore (Desktop e Mobile)",
+    "Execute o Fluxo 1 completo com a equipe para planejar e implementar uma nova funcionalidade",
+    "Acione @qa-debug e @code-review para investigar e corrigir um bug sem regressões"
+  ]
+}

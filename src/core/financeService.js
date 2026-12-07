@@ -439,7 +439,7 @@ class FinanceService {
     }
   }
 
-  getAppVersion() { return '1.3.19'; }
+  getAppVersion() { return '1.3.20'; }
 
   getAppBuildDate() {
     return 'Novembro/2026';
